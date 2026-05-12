@@ -1,0 +1,69 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+local.properties
+*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Keystore files
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+
+# Debug
+apk/
+outputs/
+out/
+
+# Release
+*release*.apk
+*debug*.apk
+
+# Generated files
+bin/
+gen/
+
+# Local configuration
+*.properties.local
+
+# OSX
+.DS_Store
+
+# Vim
+*.swp
+*.swo
+
+# Chrome
+ChromeExtension/
+
+# Backup files
+*.bak
+*.tmp
+*.backup
+
+# Gradle wrapper
+gradle/wrapper/gradle-wrapper.jar
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+*.ap_
+*.aab
+
+# Firebase
+google-services.json
+
+# App signing
+upload-keystore.jks
+release.jks
