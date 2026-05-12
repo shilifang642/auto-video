@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_video_editor"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="@string/tab_video_editor" />
+    <item
+        android:id="@+id/nav_audio_editor"
+        android:icon="@android:drawable/ic_media_play"
+        android:title="@string/tab_audio_editor" />
+    <item
+        android:id="@+id/nav_speech_recognition"
+        android:icon="@android:drawable/ic_btn_speak_now"
+        android:title="@string/tab_speech_recognition" />
+    <item
+        android:id="@+id/nav_multi_merge"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="@string/tab_multi_merge" />
+</menu>

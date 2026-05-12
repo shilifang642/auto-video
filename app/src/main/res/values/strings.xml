@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Media Editor</string>
+    <string name="tab_video_editor">Video Editor</string>
+    <string name="tab_audio_editor">Audio Editor</string>
+    <string name="tab_speech_recognition">Speech Recognition</string>
+    <string name="tab_multi_merge">Multi Merge</string>
+    <string name="select_media">Select Media</string>
+    <string name="trim">Trim</string>
+    <string name="merge">Merge</string>
+    <string name="export">Export</string>
+    <string name="start_recognition">Start Recognition</string>
+    <string name="stop_recognition">Stop Recognition</string>
+    <string name="recognized_text">Recognized Text</string>
+    <string name="add_track">Add Track</string>
+    <string name="mix_tracks">Mix Tracks</string>
+    <string name="processing">Processing...</string>
+    <string name="success">Success</string>
+    <string name="error">Error</string>
+    <string name="permission_denied">Permission Denied</string>
+    <string name="no_media_selected">No media selected</string>
+    <string name="duration">Duration: %s</string>
+    <string name="file_size">Size: %s</string>
+</resources>
